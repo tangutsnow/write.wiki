@@ -1,1 +1,1 @@
-Welcome to the write wiki!
+本项目主要分享普米语中部方言注音符号相关内容。
