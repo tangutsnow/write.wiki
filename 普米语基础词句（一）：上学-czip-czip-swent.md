@@ -2,7 +2,7 @@
 
 （基于普米语中部方言记音）
 
-# 词语
+### 词语
 
 学校 swent tront
 老师 swent bat
@@ -40,7 +40,7 @@
 报名 maet druut
 名额 maet tshont
 
-# 句子
+### 句子
 
 lhjont lhit nonp pit qelt ahp zlut piip,nonp nont jonp dint ngwent thonp ngwenp
 掌握语言和文字，才能获取知识
